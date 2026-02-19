@@ -1,6 +1,6 @@
 import ColumnObjectType, { type ColumnType } from './types/ColumnType';
 
-interface TableCellProps {
+interface TableCellViewerProps {
     item: string;
     type: ColumnType;
     className?: string;
@@ -20,7 +20,7 @@ const renderCell = (type: ColumnType, value: string, className?: string) => {
     }
 };
 
-function TableCell({ item, type, className }: TableCellProps) {
+function TableCellViewer({ item, type, className }: TableCellViewerProps) {
     return (
         <>
             {renderCell(type, item, className)}
@@ -28,4 +28,4 @@ function TableCell({ item, type, className }: TableCellProps) {
     );
 };
 
-export default TableCell;
+export default TableCellViewer;

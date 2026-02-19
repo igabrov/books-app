@@ -16,7 +16,7 @@ import {
   TableRow,
 } from "@/components/ui/table"
 import type { Column } from "./types/Column";
-import TableCellViewer from "./TableCell";
+import TableCellViewer from "./TableCellViewer";
 
 interface DataTableConfig {
   columns: Column[];
